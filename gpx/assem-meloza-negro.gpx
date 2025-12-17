@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="ASSEM MTB">
+  <metadata>
+    <name>Meloza - ASSEM Colbún</name>
+    <desc>Circuito DH Meloza en Colbún</desc>
+  </metadata>
+  <trk>
+    <name>Meloza DH</name>
+    <type>Downhill</type>
+    <trkseg>
+      <!-- Coordenadas extraídas del KMZ -->
+      <trkpt lat="-35.71533203" lon="-71.28973014">
+        <ele>0</ele>
+      </trkpt>
+    </trkseg>
+  </trk>
+</gpx>
